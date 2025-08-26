@@ -1,6 +1,6 @@
 @import "tailwindcss";
 html::selection{
-    background-color:black;
+    background-color:#4c51bf;
     color: white;
 }
 
