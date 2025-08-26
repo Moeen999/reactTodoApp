@@ -1,0 +1,13 @@
+@import "tailwindcss";
+html::selection{
+    background-color:black;
+    color: white;
+}
+
+
+.cross_line{
+    text-decoration-line: line-through;
+}
+.remove_cross_line{
+    text-decoration-line: none; 
+}
